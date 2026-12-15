@@ -25,11 +25,20 @@
       "package.json"
     ],
     "win": {
-      "target": "nsis"
+      "icon": "AOS-PVC-PRINT-icon.ico",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        }
+      ]
     },
     "nsis": {
       "oneClick": false,
-      "allowToChangeInstallationDirectory": true
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "AOS PVC PRINT"
     }
   }
 }
