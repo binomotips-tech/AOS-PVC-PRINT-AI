@@ -1,0 +1,35 @@
+{
+  "name": "aos-pvc-print",
+  "version": "1.0.0",
+  "description": "AOS PVC PRINT Desktop Software",
+  "main": "main.js",
+  "author": "AOS",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis --x64 --publish never"
+  },
+  "devDependencies": {
+    "electron": "^34.5.8",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.aos.pvcprint",
+    "productName": "AOS PVC PRINT",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}
